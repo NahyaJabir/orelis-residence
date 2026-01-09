@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "apartmentId": 1,
+    "userId": 1,
+    "startDate": "2026-01-10",
+    "endDate": "2026-01-15",
+    "amount": 150,
+    "status": "paid"
+  },
+  {
+    "id": 2,
+    "apartmentId": 1,
+    "userId": 1,
+    "startDate": "2026-01-10",
+    "endDate": "2026-01-15",
+    "amount": 150,
+    "status": "paid"
+  }
+]
