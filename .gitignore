@@ -2,3 +2,32 @@
 /node_modules/
 .env
 .DS_Store
+# OS files
+.DS_Store
+Thumbs.db
+
+# XAMPP / local server files
+xamppfiles/
+htdocs/
+
+# PHP config / sensitive files
+.env
+config.php
+*.log
+
+# Composer dependencies (if you ever use PHP packages)
+vendor/
+
+# Node / frontend dependencies
+node_modules/
+
+# Build / dist files (for frontend)
+dist/
+build/
+
+# IDE / editor files
+*.sublime-workspace
+*.sublime-project
+.vscode/
+.idea/
+
